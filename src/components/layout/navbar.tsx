@@ -15,9 +15,9 @@ const navigation = [
 ]
 
 const socialLinks = [
-  { name: 'GitHub', href: 'https://github.com/yourusername', icon: Github },
-  { name: 'LinkedIn', href: 'https://linkedin.com/in/yourusername', icon: Linkedin },
-  { name: 'Email', href: 'mailto:your@email.com', icon: Mail },
+  { name: 'GitHub', href: 'https://github.com/Ing-Ruei-Hub', icon: Github },
+  { name: 'LinkedIn', href: 'https://www.linkedin.com/in/ing-ruei-huang/', icon: Linkedin },
+  { name: 'Email', href: 'huang.in@northeastern.edu', icon: Mail },
 ]
 
 export function Navbar() {

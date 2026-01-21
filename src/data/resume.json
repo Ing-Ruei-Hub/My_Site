@@ -1,0 +1,359 @@
+{
+  "$schema": "./resume.schema.json",
+  "personal": {
+    "name": "Ing-Ruei (Rex) Huang",
+    "title": "Software Engineer",
+    "location": "Boston, MA",
+    "email": "huang.in@northeastern.edu",
+    "phone": "",
+    "website": "https://rex-huang.dev",
+    "summary": "Experienced software engineer specializing in full-stack development with expertise in .NET, React, and cloud technologies. Proven track record of delivering enterprise-level solutions that improve operational efficiency and user experience.",
+    "availability": {
+      "status": "available",
+      "message": "Open to Full-time Opportunities Starting May 2027"
+    }
+  },
+
+  "social": {
+    "github": "https://github.com/Ing-Ruei-Hub",
+    "linkedin": "https://linkedin.com/in/ing-ruei-huang",
+    "portfolio": "https://rex-huang.dev"
+  },
+
+  "experience": [
+    {
+      "id": "exp-001",
+      "company": "Shin Kong Life Insurance",
+      "companyUrl": "https://www.skl.com.tw",
+      "position": "Software Engineer",
+      "location": "Taipei, Taiwan",
+      "type": "full-time",
+      "startDate": "2021-07",
+      "endDate": "2024-07",
+      "description": "Developed and maintained enterprise-level financial systems, supporting 2000+ employees across multiple divisions with focus on digitization and automation.",
+      "achievements": [
+        "Engineered a comprehensive Financial Audit System utilizing C# and jQuery, digitizing paper-based processes and reducing total audit time by 50-80%",
+        "Built a Financial Document Application System using .NET Core 8 C# and ReactJS, enhancing user experience and system intuitiveness. Selected as a key initiative for the company's cloud transformation plan",
+        "Administered attendance management system (web and mobile applications), supporting HR department and supervisors by developing features and providing APIs for system integration, serving 1000+ employees daily",
+        "Optimized shareholding systems for financial holding, life insurance, and banking divisions, enhancing automated scheduling configurations to serve 2000+ employees",
+        "Deployed CI/CD automated deployment pipeline, streamlining complex manual deployment processes. Achieved end-to-end automation from version control to IIS website deployment, reducing operational time by over 50%"
+      ],
+      "technologies": [
+        "C#",
+        ".NET Core 8",
+        ".NET Framework",
+        "ReactJS",
+        "jQuery",
+        "SQL",
+        "IIS",
+        "CI/CD"
+      ],
+      "highlights": [
+        "Selected as a key initiative for the company's cloud transformation plan",
+        "Reduced audit time by 50-80% through digitization",
+        "Served 2000+ employees across multiple divisions"
+      ]
+    },
+    {
+      "id": "exp-002",
+      "company": "Shin Kong Life Insurance",
+      "companyUrl": "https://www.skl.com.tw",
+      "position": "Software Engineer Intern",
+      "location": "Taipei, Taiwan",
+      "type": "internship",
+      "startDate": "2021-02",
+      "endDate": "2021-06",
+      "description": "Collaborated with intern team to develop insurance product management systems for sales operations.",
+      "achievements": [
+        "Collaborated with intern team to develop an insurance product management backend using .NET Framework MVC with C#",
+        "Successfully deployed the system for 500+ sales representatives",
+        "Gained hands-on experience in enterprise software development and agile methodologies"
+      ],
+      "technologies": [
+        "C#",
+        ".NET Framework",
+        "MVC",
+        "SQL"
+      ],
+      "highlights": [
+        "Successfully deployed system for 500+ sales representatives",
+        "Gained enterprise software development experience"
+      ]
+    }
+  ],
+
+  "education": [
+    {
+      "id": "edu-001",
+      "degree": "Master of Science",
+      "field": "Information Systems",
+      "school": "Northeastern University",
+      "location": "Boston, MA",
+      "startDate": "2024-09",
+      "endDate": "2027-04",
+      "gpa": "",
+      "honors": [],
+      "courses": [
+        "Data Science Engineering Method",
+        "Application Engineering and Development"
+      ],
+      "activities": []
+    },
+    {
+      "id": "edu-002",
+      "degree": "Bachelor of Science",
+      "field": "Information Management",
+      "school": "Chang Gung University",
+      "location": "Taoyuan, Taiwan",
+      "startDate": "2017-09",
+      "endDate": "2021-06",
+      "gpa": "",
+      "honors": [
+        "Honorable Mention in the Graduation Project Competition for 'Food Gym' health tracking mobile application"
+      ],
+      "courses": [],
+      "activities": [
+        "Student Association member - Organized 5+ large-scale student events for 120+ participants"
+      ]
+    }
+  ],
+
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "items": [
+        "Python",
+        "JavaScript",
+        "C#",
+        "TypeScript",
+        "Java",
+        "SQL",
+        "Swift"
+      ],
+      "proficiency": "advanced"
+    },
+    {
+      "category": "Frontend",
+      "items": [
+        "React.js",
+        "Next.js",
+        "Vue3",
+        "jQuery",
+        "HTML5",
+        "CSS3"
+      ],
+      "proficiency": "advanced"
+    },
+    {
+      "category": "Backend",
+      "items": [
+        ".NET Core",
+        ".NET Framework",
+        "Node.js",
+        "Express"
+      ],
+      "proficiency": "expert"
+    },
+    {
+      "category": "Database",
+      "items": [
+        "MySQL",
+        "Firebase",
+        "SQL Server"
+      ],
+      "proficiency": "advanced"
+    },
+    {
+      "category": "Cloud & DevOps",
+      "items": [
+        "AWS",
+        "Terraform",
+        "Docker",
+        "Firebase",
+        "Git",
+        "IIS",
+        "CI/CD"
+      ],
+      "proficiency": "intermediate"
+    }
+  ],
+
+  "projects": [
+    {
+      "id": "proj-001",
+      "title": "F1 2025 Bayesian Championship Model",
+      "description": "Hierarchical Bayesian model for predicting Formula 1 race outcomes using PyMC",
+      "longDescription": "",
+      "role": "Data Scientist",
+      "date": "2025-12",
+      "technologies": [
+        "Python",
+        "PyMC",
+        "Pandas",
+        "FastF1 API",
+        "Numpy"
+      ],
+      "achievements": [
+        "Designed hierarchical Bayesian predictive model using PyMC and FastF1 API to forecast 2025 F1 Abu Dhabi Grand Prix results, achieving 65% accuracy and MAE of 2.53 positions",
+        "Incorporated driver skill, team performance, and track characteristics into the model for comprehensive predictions",
+        "Utilized advanced statistical techniques including MCMC sampling and posterior predictive checks to validate model performance"
+      ],
+      "metrics": [],
+      "links": {
+        "live": "https://ing-ruei-hub.github.io/F1_2025_Final_Prediction/"
+      },
+      "featured": true,
+      "image": "/images/projects/digital-university.jpg",
+      "icon": "🏎️"
+    },
+    {
+      "id": "proj-002",
+      "title": "Lottery Wheel Website",
+      "description": "Full-stack lottery application with real-time database and interactive animations",
+      "longDescription": "Developed full-stack lottery application with Next.js, TypeScript, and Firebase. Implemented user authentication, real-time database, and automated cloud deployment. Created interactive spinning wheel interface with canvas-based animations and responsive design.",
+      "role": "Full-Stack Developer",
+      "date": "2025-06",
+      "technologies": [
+        "React.js",
+        "Next.js",
+        "Node.js",
+        "TypeScript",
+        "Firebase"
+      ],
+      "achievements": [
+        "Implemented user authentication and real-time database with Firebase",
+        "Created interactive spinning wheel interface with canvas-based animations",
+        "Achieved 100% user satisfaction in testing phase",
+        "Deployed automated cloud deployment pipeline"
+      ],
+      "metrics": [
+      ],
+      "links": {
+        "live": "https://lucky-wheel-staging.web.app/login"
+      },
+      "featured": true,
+      "image": "/images/projects/lottery-wheel.jpg",
+      "icon": "🎰"
+    },
+    {
+      "id": "proj-003",
+      "title": "Food Gym",
+      "description": "Health tracking mobile application for diet and exercise monitoring",
+      "longDescription": "Graduation project that won Honorable Mention in competition. Developed a comprehensive health tracking mobile application that helps users monitor their diet and exercise routines.",
+      "role": "Lead Developer",
+      "date": "2020-12",
+      "technologies": [
+        "Swift",
+        "SourceTree",
+        "Firebase"
+      ],
+      "achievements": [
+        "Awarded Honorable Mention in Graduation Project Competition",
+        "Developed comprehensive diet and exercise tracking features",
+        "Implemented mobile-first design for optimal user experience"
+      ],
+      "metrics": [],
+      "links": {},
+      "featured": true,
+      "image": "/images/projects/food-gym.jpg",
+      "icon": "💪"
+    },
+    {
+      "id": "proj-004",
+      "title": "Financial Audit System",
+      "description": "Enterprise-level financial audit system for Shin Kong Life Insurance",
+      "longDescription": "Engineered a comprehensive Financial Audit System that digitized paper-based processes, significantly improving operational efficiency and reducing audit time.",
+      "role": "Lead Engineer",
+      "date": "2023-12",
+      "technologies": [
+        "C#",
+        "jQuery",
+        ".NET Framework",
+        "SQL Server"
+      ],
+      "achievements": [
+        "Digitized paper-based audit processes",
+        "Reduced total audit time by 50-80%",
+        "Deployed to production serving multiple departments"
+      ],
+      "metrics": [
+        {
+          "label": "Time Reduction",
+          "value": "50-80%"
+        }
+      ],
+      "links": {},
+      "featured": true,
+      "image": "/images/projects/financial-audit.jpg",
+      "icon": "📊"
+    },
+    {
+      "id": "proj-005",
+      "title": "Financial Document Application System",
+      "description": "Modern financial document management system for cloud transformation",
+      "longDescription": "Built a modern Financial Document Application System using .NET Core 8 and ReactJS. Selected as a key initiative for the company's cloud transformation plan due to enhanced user experience and system intuitiveness.",
+      "role": "Full-Stack Developer & Product Manager",
+      "date": "2024-03",
+      "technologies": [
+        ".NET Core 8",
+        "C#",
+        "ReactJS",
+        "SQL Server"
+      ],
+      "achievements": [
+        "Selected as key initiative for company's cloud transformation plan",
+        "Enhanced user experience and system intuitiveness",
+        "Implemented modern frontend with ReactJS",
+        "Built scalable backend with .NET Core 8"
+      ],
+      "metrics": [],
+      "links": {},
+      "featured": true,
+      "image": "/images/projects/financial-document.jpg",
+      "icon": "📄"
+    },
+    {
+      "id": "proj-006",
+      "title": "OrganLink-Heros",
+      "description": "OrganLink-Heroes is a comprehensive organ donation and transplantation management system.",
+      "longDescription": "OrganLink-Heroes is a comprehensive organ donation and transplantation management system. It aims to streamline the process from donor/recipient registration to organ matching, logistics, and post-operative care, facilitating efficient and life-saving organ transplants.",
+      "role": "Full-Stack Developer & Product Manager",
+      "date": "2025-12",
+      "technologies": [
+        "Java",
+        "Git",
+        "Github"
+      ],
+      "achievements": [
+        "Architected organ donation management system in Java with role-based workflows",
+        "Implemented work queue architecture and db4o database integration to coordinate multi-stakeholder processes for doctors, coordinators, and government officials"
+      ],
+      "metrics": [],
+      "links": {},
+      "featured": true,
+      "image": "/images/projects/financial-document.jpg",
+      "icon": "❤️"
+    }
+  ],
+
+  "certifications": [],
+
+  "languages": [
+    {
+      "language": "Chinese (Mandarin)",
+      "proficiency": "native"
+    },
+    {
+      "language": "English",
+      "proficiency": "professional"
+    }
+  ],
+
+  "interests": [
+    "Full-Stack Development",
+    "Cloud Architecture",
+    "System Design",
+    "Open Source Contribution",
+    "Tech Blogging"
+  ]
+}

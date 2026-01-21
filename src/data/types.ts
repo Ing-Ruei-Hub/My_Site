@@ -81,6 +81,8 @@ export interface Project {
   }
   featured: boolean
   image?: string
+  // Optional emoji or icon string shown in project headers
+  icon?: string
 }
 
 // 證照
